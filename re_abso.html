@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <title>relative & absolute</title>
+    <style>
+        .rel{
+            position: relative;
+            background-color: rgb(228, 128, 92);
+            height: 400px;
+            width: 400px;
+            top: 50px;
+            left: 400px;
+        }
+        #tv{
+            position: absolute;
+            background-color: black;
+            height: 30px;
+            width: 100px;
+            left: 35%;
+        }
+        #sofa{
+             position: absolute;
+            background-color: black;
+            height: 30px;
+            width: 100px;
+            left: 35%;
+
+        }
+    </style>
+</html>
+<body>
+    <div class="rel">
+        <div id="tv">Tv </div>
+        <div id="sofa">sofa</div>
+        <div id="fridge">fridge</div>
+    </div>
+</body>
